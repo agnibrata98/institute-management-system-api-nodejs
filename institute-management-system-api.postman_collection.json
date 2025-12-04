@@ -1,0 +1,777 @@
+{
+	"info": {
+		"_postman_id": "021d48aa-7ad6-4fd6-9856-6b30d8d374c2",
+		"name": "institute-management-system-api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40066407"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGM4MmQ4OWY4ODYwMGZhZjMxN2Q2MiIsImVtYWlsIjoiam9obkBnbWFpbC5jb20iLCJyb2xlIjoidXNlciIsImlhdCI6MTc2MjQ0MjE3MCwiZXhwIjoxNzYyNDQ1NzcwfQ.p8h4sQ7wHBiWpvDF99As9hHzBVYGKtn_tF61NFscc5I",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"Student4\",\r\n    \"email\": \"student4@yopmail.com\",\r\n    \"phone\": \"6598886640\",\r\n    \"address\": \"Sodepur, North 24 Pgs\",\r\n    \"password\": \"abcd1234\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"auth",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/auth/login",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\": \"student4@yopmail.com\",\r\n    \"password\": \"abcd1234\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/user/get-profile",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNDkxMzcwLCJleHAiOjE3NjI0OTQ5NzB9.OVK2g1PRqBd684DZb2swoNoM-KPH-3ZYmgD0f98OivI",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"Admin\",\r\n    \"email\": \"admin@gmail.com\",\r\n    \"phone\": \"6980084565\",\r\n    \"address\": \"Tolleygaunge, Kolkata\",\r\n    \"password\": \"abcd1234\"\r\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/user/get-profile",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"user",
+						"get-profile"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/admin/get-all-students",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNDk0NjUzLCJleHAiOjE3NjI0OTgyNTN9.7Z-zRlZeOhkCJvDixv2quSLmFCB_CsnRxDgHgPbelYo",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8000/api/admin/get-all-students",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"admin",
+						"get-all-students"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/admin/create-teacher",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNDk1ODc3LCJleHAiOjE3NjI0OTk0Nzd9.YghA8arhr3-oE9CK6ZZdpTWExHTIUn9ctNkeWeKstEk",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"teacher3\",\r\n    \"email\": \"teacher3@yopmail.com\",\r\n    \"phone\": \"6598825580\",\r\n    \"address\": \"Barrackpore, North 24 Pgs\",\r\n    \"password\": \"abcd1234\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/admin/create-teacher",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"admin",
+						"create-teacher"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/admin/get-all-teachers",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNDk1ODc3LCJleHAiOjE3NjI0OTk0Nzd9.YghA8arhr3-oE9CK6ZZdpTWExHTIUn9ctNkeWeKstEk",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8000/api/admin/get-all-teachers",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"admin",
+						"get-all-teachers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/course/create-course",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNDk3NjI3LCJleHAiOjE3NjI1MDEyMjd9.5frH3HbVl5T3lYBUNV0bfukc3X1a4FLvASzIE3t2ip4",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Python Django\",\r\n  \"description\": \"This course covers backend development using python and django framework\",\r\n  \"duration\": \"6 months\",\r\n  \"fees\": 35000\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/course/create-course",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"course",
+						"create-course"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/course/get-all-courses",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNDk3NjI3LCJleHAiOjE3NjI1MDEyMjd9.5frH3HbVl5T3lYBUNV0bfukc3X1a4FLvASzIE3t2ip4",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8000/api/course/get-all-courses",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"course",
+						"get-all-courses"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/course/690d946acb811284fecd085d",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "PUT",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNDk3NjI3LCJleHAiOjE3NjI1MDEyMjd9.5frH3HbVl5T3lYBUNV0bfukc3X1a4FLvASzIE3t2ip4",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"MERN Stack Web Development\",\r\n  \"description\": \"This course covers front-end and back-end web development using technologies such as HTML, CSS, JavaScript, React, Node.js, Express, and MongoDB.\",\r\n  \"duration\": \"8 months\",\r\n  \"fees\": 25000\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/course/690d946acb811284fecd085d",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"course",
+						"690d946acb811284fecd085d"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/batch/create-batch",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNDk3NjI3LCJleHAiOjE3NjI1MDEyMjd9.5frH3HbVl5T3lYBUNV0bfukc3X1a4FLvASzIE3t2ip4",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Batch A - Android Application Dev\",\r\n  \"courseId\": \"690d94dfcb811284fecd0861\",\r\n  \"teacherId\": \"690d8e30fd6cffd03acd3965\",\r\n  \"startDate\": \"2025-01-10\",\r\n  \"endDate\": \"2025-06-10\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/batch/create-batch",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"batch",
+						"create-batch"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/batch/assign/690d9b20025a75e603272207",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNTg4MTEwLCJleHAiOjE3NjI1OTE3MTB9.HomhLBSYdTbqZADhQwq81kEx7pKj454mXXDqJouFnR0",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"courseId\": \"690d94dfcb811284fecd0861\",\r\n  \"studentIds\": [\r\n    \"690ef7cfebb23ad33a7d6605\"\r\n  ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/batch/assign/690d9b20025a75e603272207",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"batch",
+						"assign",
+						"690d9b20025a75e603272207"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/batch/get-all-batches?courseId=690d94dfcb811284fecd0861",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNTg4MTEwLCJleHAiOjE3NjI1OTE3MTB9.HomhLBSYdTbqZADhQwq81kEx7pKj454mXXDqJouFnR0",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8000/api/batch/get-all-batches?courseId=690d94dfcb811284fecd0861",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"batch",
+						"get-all-batches"
+					],
+					"query": [
+						{
+							"key": "courseId",
+							"value": "690d94dfcb811284fecd0861"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/exam/create",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNTg4MTEwLCJleHAiOjE3NjI1OTE3MTB9.HomhLBSYdTbqZADhQwq81kEx7pKj454mXXDqJouFnR0",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"End Term Examination\",\r\n  \"batchId\": \"690d9b20025a75e603272207\",\r\n  \"date\": \"2025-12-15\",\r\n  \"duration\": \"4 hours\",\r\n  \"totalMarks\": 100\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/exam/create",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"exam",
+						"create"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/exam/assign-marks/690db000227d907d8a31dd27",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "PUT",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ4ZGQ1ZmQ2Y2ZmZDAzYWNkMzk2MiIsImVtYWlsIjoidGVhY2hlcjJAeW9wbWFpbC5jb20iLCJyb2xlIjoidGVhY2hlciIsImlhdCI6MTc2MjU4OTY2OCwiZXhwIjoxNzYyNTkzMjY4fQ.-_XmJDl5N80XnDp6J0lZkDINdthDHljW4NZBCTMXL-k",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"obtainedMarks\": [\r\n    {\r\n      \"studentId\": \"690d7f7fde831b91345b2354\",\r\n      \"marks\": 90\r\n    },\r\n    {\r\n      \"studentId\": \"690d7f99de831b91345b2357\",\r\n      \"marks\": 65\r\n    },\r\n    {\r\n      \"studentId\": \"690ef7cfebb23ad33a7d6605\",\r\n      \"marks\": 75\r\n    }\r\n  ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/exam/assign-marks/690efbc3bedcd5bf095ce3c2",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"exam",
+						"assign-marks",
+						"690efbc3bedcd5bf095ce3c2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/exam/results",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ4ZGQ1ZmQ2Y2ZmZDAzYWNkMzk2MiIsImVtYWlsIjoidGVhY2hlcjJAeW9wbWFpbC5jb20iLCJyb2xlIjoidGVhY2hlciIsImlhdCI6MTc2MjU4OTY2OCwiZXhwIjoxNzYyNTkzMjY4fQ.-_XmJDl5N80XnDp6J0lZkDINdthDHljW4NZBCTMXL-k",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8000/api/exam/results",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"exam",
+						"results"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/attendance/mark",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ4ZGQ1ZmQ2Y2ZmZDAzYWNkMzk2MiIsImVtYWlsIjoidGVhY2hlcjJAeW9wbWFpbC5jb20iLCJyb2xlIjoidGVhY2hlciIsImlhdCI6MTc2MjU4OTY2OCwiZXhwIjoxNzYyNTkzMjY4fQ.-_XmJDl5N80XnDp6J0lZkDINdthDHljW4NZBCTMXL-k",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"batchId\": \"690d9b20025a75e603272207\",\r\n  \"date\": \"2025-12-10\",\r\n  \"presentStudents\": [\"690d7f99de831b91345b2357\", \"690ef7cfebb23ad33a7d6605\"],\r\n  \"absentStudents\": [\"690d7f7fde831b91345b2354\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/attendance/mark",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"attendance",
+						"mark"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/attendance/student/690d7f99de831b91345b2357?batchId=690d9b20025a75e603272207",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNTA2MDg0LCJleHAiOjE3NjI1MDk2ODR9.999t2vd-SWjLz_0O9ef4f1Dki3i8fHplQs-tuMLwejs",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8000/api/attendance/student/690d7f99de831b91345b2357?batchId=690d9b20025a75e603272207",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"attendance",
+						"student",
+						"690d7f99de831b91345b2357"
+					],
+					"query": [
+						{
+							"key": "batchId",
+							"value": "690d9b20025a75e603272207"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/attendance/batch/690d9b20025a75e603272207",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNTA2MDg0LCJleHAiOjE3NjI1MDk2ODR9.999t2vd-SWjLz_0O9ef4f1Dki3i8fHplQs-tuMLwejs",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8000/api/attendance/batch/690d9b20025a75e603272207",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"attendance",
+						"batch",
+						"690d9b20025a75e603272207"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNTIwMjY0LCJleHAiOjE3NjI1MjM4NjR9.ugDxcWXQrRxyiDUm_ak3bwWJgoH5tFnCCNXU_w1vppY",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8000/api/course/courses-with-batch-enrollments",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"course",
+						"courses-with-batch-enrollments"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/exam/performance/690d7f7fde831b91345b2354",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNTIwMjY0LCJleHAiOjE3NjI1MjM4NjR9.ugDxcWXQrRxyiDUm_ak3bwWJgoH5tFnCCNXU_w1vppY",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8000/api/exam/performance/690d7f7fde831b91345b2354",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"exam",
+						"performance",
+						"690d7f7fde831b91345b2354"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/exam/send-student-report/690ef7cfebb23ad33a7d6605",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ4ZGQ1ZmQ2Y2ZmZDAzYWNkMzk2MiIsImVtYWlsIjoidGVhY2hlcjJAeW9wbWFpbC5jb20iLCJyb2xlIjoidGVhY2hlciIsImlhdCI6MTc2MjU4OTY2OCwiZXhwIjoxNzYyNTkzMjY4fQ.-_XmJDl5N80XnDp6J0lZkDINdthDHljW4NZBCTMXL-k",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/exam/send-student-report/690ef7cfebb23ad33a7d6605",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"exam",
+						"send-student-report",
+						"690ef7cfebb23ad33a7d6605"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/batch/batch-performance/690d9b20025a75e603272207",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGQ3YmJhZGU4MzFiOTEzNDViMjM1MCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzYyNTg4MTEwLCJleHAiOjE3NjI1OTE3MTB9.HomhLBSYdTbqZADhQwq81kEx7pKj454mXXDqJouFnR0",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8000/api/batch/batch-performance/690d9b20025a75e603272207",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"batch",
+						"batch-performance",
+						"690d9b20025a75e603272207"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
